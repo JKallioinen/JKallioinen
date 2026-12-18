@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Jimi!
 
-<!--
-**JKallioinen/JKallioinen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Business Information Technology student at Häme University of Applied Sciences (HAMK), with double-degree studies in Digital Business & AI at Bern University of Applied Sciences (BFH), Switzerland.
 
-Here are some ideas to get you started:
+My specializations are Software Design & Architecture and Applied Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving technical problems, building practical applications and improving existing systems.
+
+I'm currently looking for an internship or junior-level IT position.
+
+## Areas of Interest
+
+- Full-stack development
+- Mobile application development
+- Software design and architecture
+- Applied AI and integrations
+- Software testing and automation
+
+## Technologies & Tools
+
+| Category | Technologies |
+|---|---|
+| Programming & Web | JavaScript, Python, HTML, CSS, SQL |
+| Backend | Node.js, Express.js |
+| Mobile | React Native, Expo |
+| Databases | MySQL, MongoDB, SQLite |
+| Testing & Automation | Robot Framework, UiPath |
+| Development & Design | Git, GitHub, Figma |
+
+## Selected Projects
+
+*Project portfolio currently being updated.*
