@@ -29,4 +29,11 @@ I'm currently looking for an internship or junior-level IT position.
 
 ## Selected Projects
 
+### [Ticket Sales Tracker](https://github.com/JKallioinen/ticket-sales-tracker)
+
+A personal full-stack project for tracking hockey ticket availability,
+aggregating seating data and collecting historical statistics.
+
+**Technologies:** Node.js, Express, JavaScript, HTML, CSS
+
 *Project portfolio currently being updated.*
